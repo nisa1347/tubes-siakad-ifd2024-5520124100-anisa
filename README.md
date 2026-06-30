@@ -10,7 +10,7 @@
 Aplikasi ini adalah Sistem Informasi Akademik (SIAKAD) sederhana berbasis web yang dibangun menggunakan framework Laravel. Aplikasi ini mensimulasikan pengelolaan data akademik kampus, meliputi manajemen data Dosen, Mahasiswa, Mata Kuliah, Jadwal Perkuliahan, serta Kartu Rencana Studi (KRS). Aplikasi ini dilengkapi dengan sistem autentikasi berbasis role (Admin dan Mahasiswa) serta fitur-fitur bonus seperti pencarian data, dashboard statistik, dan export KRS ke PDF.
 
 ##  Link Hosting 
-- **URL Aplikasi:** anisasiakad.infinityfreeapp.com
+- **URL Aplikasi:** http://anisasiakad.infinityfreeapp.com/login
 
 ## 📖 Penjelasan Fungsi Halaman
 
