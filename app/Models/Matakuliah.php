@@ -1,0 +1,31 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+
+class Matakuliah extends Model
+{
+    use HasFactory;
+
+    protected $primaryKey = 'kode_matakuliah';
+    public $incrementing = false;
+    protected $keyType = 'string';
+
+    protected $fillable = [
+        'kode_matakuliah',
+        'nama_matakuliah',
+        'sks',
+    ];
+
+    public function jadwals()
+    {
+        return $this->hasMany(Jadwal::class, 'kode_matakuliah', 'kode_matakuliah');
+    }
+
+    public function krs()
+    {
+        return $this->hasMany(Krs::class, 'kode_matakuliah', 'kode_matakuliah');
+    }
+}
